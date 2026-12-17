@@ -1,5 +1,7 @@
 aa={"amit":"thakur","roll":1}
-print(aa['amit'])
+aa['a']={}
+aa['a']['symbol']='skl'
+print(aa)
 
 new= {
        "data": {
@@ -18,8 +20,3 @@ new= {
         "s": "SKLUSDT"
     }
 }
-print(bool(new['data']['bids']))
-# bids=list([float(i) for i in new['data']['bids']])
-# print(type(bids))
-# print(bids)
-# print(type(bids[0]))
